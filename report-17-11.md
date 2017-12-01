@@ -4,8 +4,11 @@ wy同学十一月做了以下一些事情：
 在组会上做了一次OSLO的使用报告。
 完成了八角腔成像系统中双平凸透镜部分的几何成像分析，认为其能够达到衍射极限。
 物镜部分由于参数不全，试图做黑盒的光路分析，但并不能唯一确定成像效果.
+
 [oslo](https://github.com/iontrapnet/-/blob/master/pdf/oslo-wy.pdf)
+
 [几何像差](https://github.com/iontrapnet/-/blob/master/pdf/%E5%83%8F%E5%B7%AE-wy.pdf)
+
 [CAD](https://github.com/iontrapnet/WYu-pkuphy/blob/master/%E5%B9%B3%E5%87%B8%E9%80%8F%E9%95%9C%E7%BB%84%E7%9A%84%E6%A8%A1%E6%8B%9F%E7%BB%93%E6%9E%9C.docx)
 
 2、和梅学长一起组装并测试了谐振腔。
